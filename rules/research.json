@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-05",
- "data_through": "2026-12-04",
+ "run_at": "2026-12-12",
+ "data_through": "2026-12-11",
  "combos_tested": 1958,
  "families": [
   {
@@ -22,7 +22,7 @@
     {
      "core": true,
      "name": "未使用データでの取引回数",
-     "value": 509,
+     "value": 512,
      "threshold": 80,
      "ok": true,
      "fmt": "int"
@@ -30,7 +30,7 @@
     {
      "core": true,
      "name": "未使用データのプロフィットファクター",
-     "value": 1.34481,
+     "value": 1.356551,
      "threshold": 1.25,
      "ok": true,
      "fmt": "x"
@@ -46,7 +46,7 @@
     {
      "core": true,
      "name": "月次損益の t値（全期間）",
-     "value": 1.900643,
+     "value": 1.802925,
      "threshold": 2.0,
      "ok": false,
      "fmt": "x"
@@ -54,7 +54,7 @@
     {
      "core": false,
      "name": "最大ドローダウンが平均年間利益の何年分か",
-     "value": 8.333845,
+     "value": 9.548778,
      "threshold": 2.0,
      "ok": false,
      "fmt": "x",
@@ -63,9 +63,9 @@
     {
      "core": true,
      "name": "ウォークフォワード通算のプロフィットファクター",
-     "value": 1.138701,
+     "value": 1.266822,
      "threshold": 1.15,
-     "ok": false,
+     "ok": true,
      "fmt": "x"
     },
     {
@@ -79,12 +79,12 @@
    ],
    "walk_forward": {
     "months": 108,
-    "trades": 471,
-    "monthly_mean": 2914.606159,
-    "profit_factor": 1.138701,
-    "positive_months": 0.546296,
-    "tstat": 0.839584,
-    "positive_years": 5,
+    "trades": 375,
+    "monthly_mean": 4482.726286,
+    "profit_factor": 1.266822,
+    "positive_months": 0.564815,
+    "tstat": 1.348507,
+    "positive_years": 7,
     "years": 9,
     "folds": [
      {
@@ -99,9 +99,9 @@
        "stop_pct": null,
        "market": "none"
       },
-      "pnl": 117404.063478,
+      "pnl": 117404.57272,
       "trades": 26,
-      "pf": 3.211785
+      "pf": 3.211799
      },
      {
       "year": 2019,
@@ -115,9 +115,9 @@
        "stop_pct": null,
        "market": "none"
       },
-      "pnl": -22370.262055,
+      "pnl": -22370.451283,
       "trades": 10,
-      "pf": 0.533896
+      "pf": 0.533892
      },
      {
       "year": 2020,
@@ -131,9 +131,9 @@
        "stop_pct": null,
        "market": "none"
       },
-      "pnl": -148851.258657,
+      "pnl": -148851.135542,
       "trades": 26,
-      "pf": 0.481599
+      "pf": 0.4816
      },
      {
       "year": 2021,
@@ -143,13 +143,13 @@
        "rsi_n": 2,
        "rsi_th": 5,
        "limit_pct": 0.015,
-       "max_hold": 5,
+       "max_hold": 10,
        "stop_pct": null,
        "market": "none"
       },
-      "pnl": 79414.963953,
-      "trades": 75,
-      "pf": 1.212614
+      "pnl": 69318.608739,
+      "trades": 70,
+      "pf": 1.157993
      },
      {
       "year": 2022,
@@ -163,60 +163,12 @@
        "stop_pct": null,
        "market": "none"
       },
-      "pnl": 191773.130863,
+      "pnl": 191772.852913,
       "trades": 105,
       "pf": 1.438856
      },
      {
       "year": 2023,
-      "params": {
-       "trend": 200,
-       "mom": 0.2,
-       "rsi_n": 2,
-       "rsi_th": 5,
-       "limit_pct": 0.015,
-       "max_hold": 10,
-       "stop_pct": null,
-       "market": "none"
-      },
-      "pnl": 186265.454562,
-      "trades": 68,
-      "pf": 1.797045
-     },
-     {
-      "year": 2024,
-      "params": {
-       "trend": 200,
-       "mom": 0.2,
-       "rsi_n": 2,
-       "rsi_th": 5,
-       "limit_pct": 0.015,
-       "max_hold": 10,
-       "stop_pct": null,
-       "market": "none"
-      },
-      "pnl": -52326.136205,
-      "trades": 64,
-      "pf": 0.835291
-     },
-     {
-      "year": 2025,
-      "params": {
-       "trend": 200,
-       "mom": 0.2,
-       "rsi_n": 2,
-       "rsi_th": 5,
-       "limit_pct": 0.015,
-       "max_hold": 10,
-       "stop_pct": null,
-       "market": "none"
-      },
-      "pnl": -97844.154024,
-      "trades": 66,
-      "pf": 0.712264
-     },
-     {
-      "year": 2026,
       "params": {
        "trend": 200,
        "mom": 0.2,
@@ -227,89 +179,137 @@
        "stop_pct": null,
        "market": "none"
       },
-      "pnl": 61311.663209,
-      "trades": 31,
-      "pf": 1.338122
+      "pnl": 97415.86102,
+      "trades": 19,
+      "pf": 2.719765
+     },
+     {
+      "year": 2024,
+      "params": {
+       "trend": 200,
+       "mom": 0.2,
+       "rsi_n": 3,
+       "rsi_th": 5,
+       "limit_pct": 0.015,
+       "max_hold": 10,
+       "stop_pct": null,
+       "market": "none"
+      },
+      "pnl": 14046.219236,
+      "trades": 22,
+      "pf": 1.19337
+     },
+     {
+      "year": 2025,
+      "params": {
+       "trend": 200,
+       "mom": 0.2,
+       "rsi_n": 3,
+       "rsi_th": 5,
+       "limit_pct": 0.015,
+       "max_hold": 10,
+       "stop_pct": null,
+       "market": "none"
+      },
+      "pnl": 6775.257992,
+      "trades": 23,
+      "pf": 1.067887
+     },
+     {
+      "year": 2026,
+      "params": {
+       "trend": 200,
+       "mom": 0.2,
+       "rsi_n": 2,
+       "rsi_th": 5,
+       "limit_pct": 0.015,
+       "max_hold": 10,
+       "stop_pct": null,
+       "market": "none"
+      },
+      "pnl": 158622.653047,
+      "trades": 74,
+      "pf": 1.435181
      }
     ]
    },
    "is": {
-    "trades": 797,
-    "win_rate": 0.612296,
-    "profit_factor": 1.098001,
-    "avg_pnl": 487.571283,
-    "avg_ret": 0.002127,
-    "avg_win": 8921.714927,
-    "avg_loss": -12832.370783,
-    "avg_days": 4.977415,
-    "total_pnl": 388594.312186,
+    "trades": 796,
+    "win_rate": 0.609296,
+    "profit_factor": 1.081871,
+    "avg_pnl": 410.365584,
+    "avg_ret": 0.001891,
+    "avg_win": 8899.929815,
+    "avg_loss": -12828.986995,
+    "avg_days": 4.988693,
+    "total_pnl": 326651.004705,
     "months": 96,
-    "monthly_mean": 4021.53721,
-    "monthly_median": 9269.250307,
-    "monthly_std": 48487.52854,
-    "monthly_worst": -202592.01827,
-    "monthly_best": 108422.974848,
+    "monthly_mean": 3376.294225,
+    "monthly_median": 9269.282582,
+    "monthly_std": 48681.168359,
+    "monthly_worst": -202592.106327,
+    "monthly_best": 108423.068425,
     "positive_months": 0.583333,
     "active_months": 96,
     "positive_active_months": 0.583333,
     "target_months": 0.0,
-    "tstat": 0.812639,
-    "max_drawdown": 737025.337851,
-    "max_drawdown_pct": 0.245675,
-    "annual_return_pct": 0.016086,
-    "target_ratio": 0.020108
+    "tstat": 0.67954,
+    "max_drawdown": 803703.245354,
+    "max_drawdown_pct": 0.267901,
+    "annual_return_pct": 0.013505,
+    "target_ratio": 0.016881
    },
    "oos": {
-    "trades": 509,
-    "win_rate": 0.62279,
-    "profit_factor": 1.34481,
-    "avg_pnl": 1474.804739,
-    "avg_ret": 0.00574,
-    "avg_win": 9235.791486,
-    "avg_loss": -11338.907755,
-    "avg_days": 4.81336,
-    "total_pnl": 750675.61207,
+    "trades": 512,
+    "win_rate": 0.625,
+    "profit_factor": 1.356551,
+    "avg_pnl": 1516.088383,
+    "avg_ret": 0.005863,
+    "avg_win": 9229.086244,
+    "avg_loss": -11338.908053,
+    "avg_days": 4.808594,
+    "total_pnl": 776237.251882,
     "months": 60,
-    "monthly_mean": 12727.022535,
-    "monthly_median": 19110.456385,
-    "monthly_std": 48258.692302,
+    "monthly_mean": 12834.36685,
+    "monthly_median": 20674.951342,
+    "monthly_std": 48279.095616,
     "monthly_worst": -106915.787533,
-    "monthly_best": 115209.400526,
+    "monthly_best": 115209.475823,
     "positive_months": 0.583333,
     "active_months": 60,
     "positive_active_months": 0.583333,
     "target_months": 0.0,
-    "tstat": 2.042805,
-    "max_drawdown": 249463.890828,
+    "tstat": 2.059164,
+    "max_drawdown": 249463.841992,
     "max_drawdown_pct": 0.083155,
-    "annual_return_pct": 0.050908,
-    "target_ratio": 0.063635
+    "annual_return_pct": 0.051337,
+    "target_ratio": 0.064172
    },
    "full": {
-    "trades": 1306,
-    "win_rate": 0.616386,
-    "profit_factor": 1.18548,
-    "avg_pnl": 872.335317,
-    "avg_ret": 0.003535,
-    "avg_win": 9045.394764,
-    "avg_loss": -12260.025671,
-    "avg_days": 4.913476,
-    "total_pnl": 1139269.924256,
+    "trades": 1308,
+    "win_rate": 0.615443,
+    "profit_factor": 1.17884,
+    "avg_pnl": 843.186741,
+    "avg_ret": 0.003445,
+    "avg_win": 9030.774606,
+    "avg_loss": -12260.209347,
+    "avg_days": 4.918196,
+    "total_pnl": 1102888.256587,
     "months": 156,
-    "monthly_mean": 7369.800797,
-    "monthly_median": 10661.938732,
-    "monthly_std": 48430.346043,
-    "monthly_worst": -202592.01827,
-    "monthly_best": 115209.400526,
+    "monthly_mean": 7014.014465,
+    "monthly_median": 10661.927572,
+    "monthly_std": 48590.499987,
+    "monthly_worst": -202592.106327,
+    "monthly_best": 115209.475823,
     "positive_months": 0.583333,
     "active_months": 156,
     "positive_active_months": 0.583333,
     "target_months": 0.0,
-    "tstat": 1.900643,
-    "max_drawdown": 737025.337851,
-    "max_drawdown_pct": 0.245675,
-    "annual_return_pct": 0.029479,
-    "target_ratio": 0.036849
+    "tstat": 1.802925,
+    "max_drawdown": 803703.245354,
+    "max_drawdown_pct": 0.267901,
+    "annual_return_pct": 0.028056,
+    "target_ratio": 0.03507
    }
   },
   {
@@ -352,7 +352,7 @@
     {
      "core": true,
      "name": "月次損益の t値（全期間）",
-     "value": 2.422315,
+     "value": 2.422319,
      "threshold": 2.0,
      "ok": true,
      "fmt": "x"
@@ -360,7 +360,7 @@
     {
      "core": false,
      "name": "最大ドローダウンが平均年間利益の何年分か",
-     "value": 5.80009,
+     "value": 5.800079,
      "threshold": 2.0,
      "ok": false,
      "fmt": "x",
@@ -369,7 +369,7 @@
     {
      "core": true,
      "name": "ウォークフォワード通算のプロフィットファクター",
-     "value": 1.054899,
+     "value": 1.0549,
      "threshold": 1.15,
      "ok": false,
      "fmt": "x"
@@ -386,10 +386,10 @@
    "walk_forward": {
     "months": 108,
     "trades": 219,
-    "monthly_mean": 554.189334,
-    "profit_factor": 1.054899,
+    "monthly_mean": 554.191848,
+    "profit_factor": 1.0549,
     "positive_months": 0.462963,
-    "tstat": 0.204328,
+    "tstat": 0.204329,
     "positive_years": 5,
     "years": 9,
     "folds": [
@@ -402,9 +402,9 @@
        "limit_pct": 0.015,
        "max_hold": 5
       },
-      "pnl": -82640.767862,
+      "pnl": -82641.3507,
       "trades": 49,
-      "pf": 0.704417
+      "pf": 0.704416
      },
      {
       "year": 2019,
@@ -415,7 +415,7 @@
        "limit_pct": 0.015,
        "max_hold": 10
       },
-      "pnl": -78267.280815,
+      "pnl": -78267.221365,
       "trades": 25,
       "pf": 0.469356
      },
@@ -428,9 +428,9 @@
        "limit_pct": 0.015,
        "max_hold": 10
       },
-      "pnl": -134978.020827,
+      "pnl": -134977.655553,
       "trades": 30,
-      "pf": 0.554355
+      "pf": 0.554356
      },
      {
       "year": 2021,
@@ -441,9 +441,9 @@
        "limit_pct": 0.015,
        "max_hold": 10
       },
-      "pnl": 70788.410912,
+      "pnl": 70788.637912,
       "trades": 22,
-      "pf": 2.159108
+      "pf": 2.159113
      },
      {
       "year": 2022,
@@ -454,9 +454,9 @@
        "limit_pct": 0.015,
        "max_hold": 10
       },
-      "pnl": 12440.978749,
+      "pnl": 12441.039401,
       "trades": 22,
-      "pf": 1.188876
+      "pf": 1.188877
      },
      {
       "year": 2023,
@@ -467,9 +467,9 @@
        "limit_pct": 0.015,
        "max_hold": 10
       },
-      "pnl": 69676.230213,
+      "pnl": 69676.24915,
       "trades": 13,
-      "pf": 5.711505
+      "pf": 5.711503
      },
      {
       "year": 2024,
@@ -480,9 +480,9 @@
        "limit_pct": 0.015,
        "max_hold": 10
       },
-      "pnl": 148957.757414,
+      "pnl": 148957.815452,
       "trades": 23,
-      "pf": 4.569667
+      "pf": 4.569662
      },
      {
       "year": 2025,
@@ -493,7 +493,7 @@
        "limit_pct": 0.015,
        "max_hold": 10
       },
-      "pnl": -52599.147959,
+      "pnl": -52599.082897,
       "trades": 13,
       "pf": 0.490307
      },
@@ -515,25 +515,25 @@
    "is": {
     "trades": 149,
     "win_rate": 0.671141,
-    "profit_factor": 1.457417,
-    "avg_pnl": 1965.711053,
+    "profit_factor": 1.457418,
+    "avg_pnl": 1965.716196,
     "avg_ret": 0.008421,
-    "avg_win": 9332.057857,
-    "avg_loss": -13067.649772,
+    "avg_win": 9332.066242,
+    "avg_loss": -13067.651245,
     "avg_days": 4.630872,
-    "total_pnl": 292890.946879,
+    "total_pnl": 292891.713208,
     "months": 96,
-    "monthly_mean": 3050.947363,
+    "monthly_mean": 3050.955346,
     "monthly_median": 0.0,
-    "monthly_std": 18530.312339,
-    "monthly_worst": -58341.886492,
-    "monthly_best": 41807.005129,
+    "monthly_std": 18530.314604,
+    "monthly_worst": -58341.873803,
+    "monthly_best": 41807.090352,
     "positive_months": 0.479167,
     "active_months": 66,
     "positive_active_months": 0.69697,
     "target_months": 0.0,
-    "tstat": 1.613198,
-    "max_drawdown": 257810.00415,
+    "tstat": 1.613202,
+    "max_drawdown": 257809.946884,
     "max_drawdown_pct": 0.085937,
     "annual_return_pct": 0.012204,
     "target_ratio": 0.015255
@@ -542,24 +542,24 @@
     "trades": 93,
     "win_rate": 0.612903,
     "profit_factor": 1.952423,
-    "avg_pnl": 3063.979641,
+    "avg_pnl": 3063.981821,
     "avg_ret": 0.010666,
-    "avg_win": 10247.974132,
-    "avg_loss": -8310.678303,
+    "avg_win": 10247.978516,
+    "avg_loss": -8310.679614,
     "avg_days": 4.645161,
-    "total_pnl": 284950.106628,
+    "total_pnl": 284950.309317,
     "months": 60,
-    "monthly_mean": 4749.168444,
+    "monthly_mean": 4749.171822,
     "monthly_median": 0.0,
-    "monthly_std": 20090.475648,
+    "monthly_std": 20090.476745,
     "monthly_worst": -82855.62411,
     "monthly_best": 80495.953537,
     "positive_months": 0.466667,
     "active_months": 41,
     "positive_active_months": 0.682927,
     "target_months": 0.0,
-    "tstat": 1.831062,
-    "max_drawdown": 236658.452858,
+    "tstat": 1.831063,
+    "max_drawdown": 236658.477902,
     "max_drawdown_pct": 0.078886,
     "annual_return_pct": 0.018997,
     "target_ratio": 0.023746
@@ -567,25 +567,25 @@
    "full": {
     "trades": 242,
     "win_rate": 0.64876,
-    "profit_factor": 1.615052,
-    "avg_pnl": 2387.772948,
+    "profit_factor": 1.615053,
+    "avg_pnl": 2387.776953,
     "avg_ret": 0.009284,
-    "avg_win": 9664.58797,
-    "avg_loss": -11052.932444,
+    "avg_win": 9664.594902,
+    "avg_loss": -11052.933849,
     "avg_days": 4.636364,
-    "total_pnl": 577841.053506,
+    "total_pnl": 577842.022525,
     "months": 156,
-    "monthly_mean": 3704.109317,
+    "monthly_mean": 3704.115529,
     "monthly_median": 0.0,
-    "monthly_std": 19099.210445,
+    "monthly_std": 19099.212134,
     "monthly_worst": -82855.62411,
     "monthly_best": 80495.953537,
     "positive_months": 0.474359,
     "active_months": 107,
     "positive_active_months": 0.691589,
     "target_months": 0.0,
-    "tstat": 2.422315,
-    "max_drawdown": 257810.00415,
+    "tstat": 2.422319,
+    "max_drawdown": 257809.946884,
     "max_drawdown_pct": 0.085937,
     "annual_return_pct": 0.014816,
     "target_ratio": 0.018521
@@ -598,7 +598,7 @@
    "candidate_params": {
     "trend": 200,
     "rsi_n": 3,
-    "rsi_th": 100,
+    "rsi_th": 20,
     "limit_pct": 0.05,
     "market": "up200"
    },
@@ -607,7 +607,7 @@
     {
      "core": true,
      "name": "未使用データでの取引回数",
-     "value": 101,
+     "value": 92,
      "threshold": 80,
      "ok": true,
      "fmt": "int"
@@ -615,7 +615,7 @@
     {
      "core": true,
      "name": "未使用データのプロフィットファクター",
-     "value": 1.060907,
+     "value": 1.077694,
      "threshold": 1.25,
      "ok": false,
      "fmt": "x"
@@ -623,7 +623,7 @@
     {
      "core": false,
      "name": "未使用データでプラスだった月の割合（取引があった月のうち）",
-     "value": 0.444444,
+     "value": 0.5,
      "threshold": 0.55,
      "ok": false,
      "fmt": "pct"
@@ -631,7 +631,7 @@
     {
      "core": true,
      "name": "月次損益の t値（全期間）",
-     "value": 1.624833,
+     "value": 1.820895,
      "threshold": 2.0,
      "ok": false,
      "fmt": "x"
@@ -639,7 +639,7 @@
     {
      "core": false,
      "name": "最大ドローダウンが平均年間利益の何年分か",
-     "value": 8.852129,
+     "value": 8.065185,
      "threshold": 2.0,
      "ok": false,
      "fmt": "x",
@@ -648,7 +648,7 @@
     {
      "core": true,
      "name": "ウォークフォワード通算のプロフィットファクター",
-     "value": 0.778402,
+     "value": 0.889445,
      "threshold": 1.15,
      "ok": false,
      "fmt": "x"
@@ -656,7 +656,7 @@
     {
      "core": true,
      "name": "近傍パラメータが学習期間で黒字だった割合",
-     "value": 0.833333,
+     "value": 0.714286,
      "threshold": 0.6,
      "ok": true,
      "fmt": "pct"
@@ -664,12 +664,12 @@
    ],
    "walk_forward": {
     "months": 108,
-    "trades": 428,
-    "monthly_mean": -1862.874271,
-    "profit_factor": 0.778402,
-    "positive_months": 0.287037,
-    "tstat": -1.896529,
-    "positive_years": 1,
+    "trades": 439,
+    "monthly_mean": -904.600992,
+    "profit_factor": 0.889445,
+    "positive_months": 0.342593,
+    "tstat": -0.879193,
+    "positive_years": 3,
     "years": 9,
     "folds": [
      {
@@ -681,9 +681,9 @@
        "limit_pct": 0.02,
        "market": "up200"
       },
-      "pnl": -46106.890151,
+      "pnl": -46106.670977,
       "trades": 122,
-      "pf": 0.827264
+      "pf": 0.827265
      },
      {
       "year": 2019,
@@ -694,22 +694,22 @@
        "limit_pct": 0.05,
        "market": "up200"
       },
-      "pnl": -5761.929594,
+      "pnl": -5761.923204,
       "trades": 5,
-      "pf": 0.160687
+      "pf": 0.160685
      },
      {
       "year": 2020,
       "params": {
-       "trend": 0,
+       "trend": 200,
        "rsi_n": 3,
-       "rsi_th": 10,
+       "rsi_th": 20,
        "limit_pct": 0.03,
        "market": "up200"
       },
-      "pnl": -40887.573428,
-      "trades": 81,
-      "pf": 0.75282
+      "pnl": 40306.408813,
+      "trades": 92,
+      "pf": 1.283376
      },
      {
       "year": 2021,
@@ -720,12 +720,25 @@
        "limit_pct": 0.03,
        "market": "up200"
       },
-      "pnl": -54823.227417,
+      "pnl": -54823.672664,
       "trades": 79,
-      "pf": 0.669087
+      "pf": 0.669084
      },
      {
       "year": 2022,
+      "params": {
+       "trend": 200,
+       "rsi_n": 3,
+       "rsi_th": 20,
+       "limit_pct": 0.05,
+       "market": "up200"
+      },
+      "pnl": -10264.784994,
+      "trades": 5,
+      "pf": 0.205532
+     },
+     {
+      "year": 2023,
       "params": {
        "trend": 200,
        "rsi_n": 3,
@@ -733,22 +746,9 @@
        "limit_pct": 0.05,
        "market": "up200"
       },
-      "pnl": -11519.252495,
-      "trades": 7,
-      "pf": 0.187341
-     },
-     {
-      "year": 2023,
-      "params": {
-       "trend": 200,
-       "rsi_n": 2,
-       "rsi_th": 100,
-       "limit_pct": 0.05,
-       "market": "up200"
-      },
-      "pnl": -3820.24671,
-      "trades": 12,
-      "pf": 0.835147
+      "pnl": 17224.82527,
+      "trades": 14,
+      "pf": 1.736143
      },
      {
       "year": 2024,
@@ -759,9 +759,9 @@
        "limit_pct": 0.03,
        "market": "up200"
       },
-      "pnl": -100873.762361,
+      "pnl": -100873.592471,
       "trades": 59,
-      "pf": 0.307854
+      "pf": 0.307855
      },
      {
       "year": 2025,
@@ -772,9 +772,9 @@
        "limit_pct": 0.05,
        "market": "up200"
       },
-      "pnl": -8748.046561,
+      "pnl": -8748.004299,
       "trades": 15,
-      "pf": 0.830323
+      "pf": 0.830324
      },
      {
       "year": 2026,
@@ -792,82 +792,82 @@
     ]
    },
    "is": {
-    "trades": 128,
-    "win_rate": 0.523438,
-    "profit_factor": 1.661862,
-    "avg_pnl": 1172.345646,
-    "avg_ret": 0.004866,
-    "avg_win": 5623.653222,
-    "avg_loss": -3716.795461,
+    "trades": 123,
+    "win_rate": 0.536585,
+    "profit_factor": 1.755473,
+    "avg_pnl": 1316.914893,
+    "avg_ret": 0.005433,
+    "avg_win": 5702.880102,
+    "avg_loss": -3761.571139,
     "avg_days": 0.0,
-    "total_pnl": 150060.242733,
+    "total_pnl": 161980.531812,
     "months": 96,
-    "monthly_mean": 1563.127528,
+    "monthly_mean": 1687.297206,
     "monthly_median": 0.0,
-    "monthly_std": 8026.848603,
-    "monthly_worst": -24870.20703,
-    "monthly_best": 35485.25424,
-    "positive_months": 0.34375,
-    "active_months": 54,
-    "positive_active_months": 0.611111,
+    "monthly_std": 7877.639842,
+    "monthly_worst": -20020.140489,
+    "monthly_best": 35485.210106,
+    "positive_months": 0.333333,
+    "active_months": 52,
+    "positive_active_months": 0.615385,
     "target_months": 0.0,
-    "tstat": 1.908029,
-    "max_drawdown": 48844.388572,
-    "max_drawdown_pct": 0.016281,
-    "annual_return_pct": 0.006253,
-    "target_ratio": 0.007816
+    "tstat": 2.098607,
+    "max_drawdown": 49238.721306,
+    "max_drawdown_pct": 0.016413,
+    "annual_return_pct": 0.006749,
+    "target_ratio": 0.008436
    },
    "oos": {
-    "trades": 101,
-    "win_rate": 0.475248,
-    "profit_factor": 1.060907,
-    "avg_pnl": 141.398451,
-    "avg_ret": 0.000305,
-    "avg_win": 5182.451334,
-    "avg_loss": -4424.083405,
+    "trades": 92,
+    "win_rate": 0.478261,
+    "profit_factor": 1.077694,
+    "avg_pnl": 183.260329,
+    "avg_ret": 0.000588,
+    "avg_win": 5315.102336,
+    "avg_loss": -4520.928178,
     "avg_days": 0.0,
-    "total_pnl": 14281.243576,
+    "total_pnl": 16859.950229,
     "months": 60,
-    "monthly_mean": 238.020726,
+    "monthly_mean": 280.99917,
     "monthly_median": 0.0,
-    "monthly_std": 8211.967742,
-    "monthly_worst": -26151.224033,
-    "monthly_best": 29069.069906,
-    "positive_months": 0.266667,
+    "monthly_std": 7828.708902,
+    "monthly_worst": -26296.219533,
+    "monthly_best": 22279.163723,
+    "positive_months": 0.3,
     "active_months": 36,
-    "positive_active_months": 0.444444,
+    "positive_active_months": 0.5,
     "target_months": 0.0,
-    "tstat": 0.224514,
-    "max_drawdown": 77796.203916,
-    "max_drawdown_pct": 0.025932,
-    "annual_return_pct": 0.000952,
-    "target_ratio": 0.00119
+    "tstat": 0.278029,
+    "max_drawdown": 77703.306908,
+    "max_drawdown_pct": 0.025901,
+    "annual_return_pct": 0.001124,
+    "target_ratio": 0.001405
    },
    "full": {
-    "trades": 229,
-    "win_rate": 0.502183,
-    "profit_factor": 1.356334,
-    "avg_pnl": 717.648412,
-    "avg_ret": 0.002854,
-    "avg_win": 5439.49939,
-    "avg_loss": -4045.622312,
+    "trades": 215,
+    "win_rate": 0.511628,
+    "profit_factor": 1.414545,
+    "avg_pnl": 831.816196,
+    "avg_ret": 0.00336,
+    "avg_win": 5547.768996,
+    "avg_loss": -4108.705786,
     "avg_days": 0.0,
-    "total_pnl": 164341.48631,
+    "total_pnl": 178840.482041,
     "months": 156,
-    "monthly_mean": 1053.471066,
+    "monthly_mean": 1146.413346,
     "monthly_median": 0.0,
-    "monthly_std": 8097.972794,
-    "monthly_worst": -26151.224033,
-    "monthly_best": 35485.25424,
-    "positive_months": 0.314103,
-    "active_months": 90,
-    "positive_active_months": 0.544444,
+    "monthly_std": 7863.549645,
+    "monthly_worst": -26296.219533,
+    "monthly_best": 35485.210106,
+    "positive_months": 0.320513,
+    "active_months": 88,
+    "positive_active_months": 0.568182,
     "target_months": 0.0,
-    "tstat": 1.624833,
-    "max_drawdown": 111905.538906,
-    "max_drawdown_pct": 0.037302,
-    "annual_return_pct": 0.004214,
-    "target_ratio": 0.005267
+    "tstat": 1.820895,
+    "max_drawdown": 110952.423789,
+    "max_drawdown_pct": 0.036984,
+    "annual_return_pct": 0.004586,
+    "target_ratio": 0.005732
    }
   },
   {
@@ -888,7 +888,7 @@
     {
      "core": true,
      "name": "未使用データでの取引回数",
-     "value": 85,
+     "value": 88,
      "threshold": 80,
      "ok": true,
      "fmt": "int"
@@ -896,7 +896,7 @@
     {
      "core": true,
      "name": "未使用データのプロフィットファクター",
-     "value": 0.832211,
+     "value": 0.969447,
      "threshold": 1.25,
      "ok": false,
      "fmt": "x"
@@ -912,7 +912,7 @@
     {
      "core": true,
      "name": "月次損益の t値（全期間）",
-     "value": 1.274978,
+     "value": 1.327575,
      "threshold": 2.0,
      "ok": false,
      "fmt": "x"
@@ -920,7 +920,7 @@
     {
      "core": false,
      "name": "最大ドローダウンが平均年間利益の何年分か",
-     "value": 10.095705,
+     "value": 9.588226,
      "threshold": 2.0,
      "ok": false,
      "fmt": "x",
@@ -929,7 +929,7 @@
     {
      "core": true,
      "name": "ウォークフォワード通算のプロフィットファクター",
-     "value": 0.921836,
+     "value": 0.989172,
      "threshold": 1.15,
      "ok": false,
      "fmt": "x"
@@ -945,11 +945,11 @@
    ],
    "walk_forward": {
     "months": 108,
-    "trades": 194,
-    "monthly_mean": -111.042647,
-    "profit_factor": 0.921836,
+    "trades": 197,
+    "monthly_mean": -105.255381,
+    "profit_factor": 0.989172,
     "positive_months": 0.296296,
-    "tstat": -0.068324,
+    "tstat": -0.064725,
     "positive_years": 5,
     "years": 9,
     "folds": [
@@ -964,9 +964,9 @@
        "stop_pct": 0.07,
        "market": "none"
       },
-      "pnl": 33206.573725,
+      "pnl": 33206.640386,
       "trades": 14,
-      "pf": 1.737498
+      "pf": 1.737499
      },
      {
       "year": 2019,
@@ -979,9 +979,9 @@
        "stop_pct": 0.07,
        "market": "none"
       },
-      "pnl": -38268.916167,
+      "pnl": -38268.997587,
       "trades": 27,
-      "pf": 0.65836
+      "pf": 0.658359
      },
      {
       "year": 2020,
@@ -994,9 +994,9 @@
        "stop_pct": 0.07,
        "market": "none"
       },
-      "pnl": 34798.880121,
+      "pnl": 34798.653297,
       "trades": 44,
-      "pf": 1.164161
+      "pf": 1.16416
      },
      {
       "year": 2021,
@@ -1009,7 +1009,7 @@
        "stop_pct": 0.12,
        "market": "none"
       },
-      "pnl": -88023.602013,
+      "pnl": -88023.602858,
       "trades": 34,
       "pf": 0.637364
      },
@@ -1024,9 +1024,9 @@
        "stop_pct": 0.07,
        "market": "down200"
       },
-      "pnl": 30112.077877,
+      "pnl": 30112.366238,
       "trades": 36,
-      "pf": 1.175551
+      "pf": 1.175553
      },
      {
       "year": 2023,
@@ -1039,7 +1039,7 @@
        "stop_pct": 0.07,
        "market": "down200"
       },
-      "pnl": 6671.386988,
+      "pnl": 6671.416755,
       "trades": 1,
       "pf": 9.99
      },
@@ -1054,7 +1054,7 @@
        "stop_pct": 0.07,
        "market": "down200"
       },
-      "pnl": -9729.367548,
+      "pnl": -9729.364612,
       "trades": 8,
       "pf": 0.735515
      },
@@ -1069,9 +1069,9 @@
        "stop_pct": 0.07,
        "market": "down200"
       },
-      "pnl": -76592.327589,
+      "pnl": -76592.185864,
       "trades": 19,
-      "pf": 0.478353
+      "pf": 0.478354
      },
      {
       "year": 2026,
@@ -1084,9 +1084,9 @@
        "stop_pct": 0.07,
        "market": "none"
       },
-      "pnl": 95832.688727,
-      "trades": 11,
-      "pf": 1.310807
+      "pnl": 96457.493143,
+      "trades": 14,
+      "pf": 2.163416
      }
     ]
    },
@@ -1094,79 +1094,79 @@
     "trades": 166,
     "win_rate": 0.548193,
     "profit_factor": 1.373437,
-    "avg_pnl": 1679.879271,
+    "avg_pnl": 1679.878825,
     "avg_ret": 0.004468,
-    "avg_win": 11270.31368,
-    "avg_loss": -9956.514478,
+    "avg_win": 11270.312072,
+    "avg_loss": -9956.513514,
     "avg_days": 1.909639,
-    "total_pnl": 278859.959013,
+    "total_pnl": 278859.885009,
     "months": 96,
-    "monthly_mean": 2904.79124,
+    "monthly_mean": 2904.790469,
     "monthly_median": 0.0,
-    "monthly_std": 16855.847249,
-    "monthly_worst": -38740.229773,
-    "monthly_best": 72708.027462,
+    "monthly_std": 16855.864671,
+    "monthly_worst": -38740.234067,
+    "monthly_best": 72707.996225,
     "positive_months": 0.260417,
     "active_months": 42,
     "positive_active_months": 0.595238,
     "target_months": 0.0,
-    "tstat": 1.688496,
-    "max_drawdown": 125298.28444,
+    "tstat": 1.688493,
+    "max_drawdown": 125297.958514,
     "max_drawdown_pct": 0.041766,
     "annual_return_pct": 0.011619,
     "target_ratio": 0.014524
    },
    "oos": {
-    "trades": 85,
-    "win_rate": 0.470588,
-    "profit_factor": 0.832211,
-    "avg_pnl": -1016.787926,
-    "avg_ret": -0.002493,
-    "avg_win": 10716.692,
-    "avg_loss": -11446.54786,
-    "avg_days": 1.835294,
-    "total_pnl": -86426.973705,
+    "trades": 88,
+    "win_rate": 0.488636,
+    "profit_factor": 0.969447,
+    "avg_pnl": -178.839295,
+    "avg_ret": 0.000946,
+    "avg_win": 11612.947548,
+    "avg_loss": -11446.546723,
+    "avg_days": 1.818182,
+    "total_pnl": -15737.857961,
     "months": 60,
-    "monthly_mean": -272.716228,
+    "monthly_mean": -41.164299,
     "monthly_median": 0.0,
-    "monthly_std": 15812.531559,
+    "monthly_std": 16340.687441,
     "monthly_worst": -45957.237964,
     "monthly_best": 58393.125041,
     "positive_months": 0.183333,
     "active_months": 22,
     "positive_active_months": 0.5,
     "target_months": 0.0,
-    "tstat": -0.133593,
-    "max_drawdown": 203853.238149,
+    "tstat": -0.019513,
+    "max_drawdown": 203853.078426,
     "max_drawdown_pct": 0.067951,
-    "annual_return_pct": -0.001091,
-    "target_ratio": -0.001364
+    "annual_return_pct": -0.000165,
+    "target_ratio": -0.000206
    },
    "full": {
-    "trades": 251,
-    "win_rate": 0.521912,
-    "profit_factor": 1.152503,
-    "avg_pnl": 766.66528,
-    "avg_ret": 0.002111,
-    "avg_win": 11101.268892,
-    "avg_loss": -10515.276996,
-    "avg_days": 1.884462,
-    "total_pnl": 192432.985308,
+    "trades": 254,
+    "win_rate": 0.527559,
+    "profit_factor": 1.208524,
+    "avg_pnl": 1035.913492,
+    "avg_ret": 0.003248,
+    "avg_win": 11380.262262,
+    "avg_loss": -10515.275967,
+    "avg_days": 1.877953,
+    "total_pnl": 263122.027048,
     "months": 156,
-    "monthly_mean": 1682.672983,
+    "monthly_mean": 1771.730943,
     "monthly_median": 0.0,
-    "monthly_std": 16483.870836,
+    "monthly_std": 16668.673506,
     "monthly_worst": -45957.237964,
-    "monthly_best": 72708.027462,
+    "monthly_best": 72707.996225,
     "positive_months": 0.230769,
     "active_months": 64,
     "positive_active_months": 0.5625,
     "target_months": 0.0,
-    "tstat": 1.274978,
-    "max_drawdown": 203853.238149,
+    "tstat": 1.327575,
+    "max_drawdown": 203853.078426,
     "max_drawdown_pct": 0.067951,
-    "annual_return_pct": 0.006731,
-    "target_ratio": 0.008413
+    "annual_return_pct": 0.007087,
+    "target_ratio": 0.008859
    }
   },
   {
@@ -1176,7 +1176,7 @@
    "candidate_params": {
     "lookback": 250,
     "vol_ratio": 3.0,
-    "exit_sma": 20,
+    "exit_sma": 10,
     "max_hold": 20,
     "stop_pct": null,
     "market": "up200"
@@ -1186,7 +1186,7 @@
     {
      "core": true,
      "name": "未使用データでの取引回数",
-     "value": 156,
+     "value": 214,
      "threshold": 80,
      "ok": true,
      "fmt": "int"
@@ -1194,23 +1194,23 @@
     {
      "core": true,
      "name": "未使用データのプロフィットファクター",
-     "value": 1.082724,
+     "value": 1.334059,
      "threshold": 1.25,
-     "ok": false,
+     "ok": true,
      "fmt": "x"
     },
     {
      "core": false,
      "name": "未使用データでプラスだった月の割合（取引があった月のうち）",
-     "value": 0.415094,
+     "value": 0.574074,
      "threshold": 0.55,
-     "ok": false,
+     "ok": true,
      "fmt": "pct"
     },
     {
      "core": true,
      "name": "月次損益の t値（全期間）",
-     "value": 1.033329,
+     "value": 1.413746,
      "threshold": 2.0,
      "ok": false,
      "fmt": "x"
@@ -1218,7 +1218,7 @@
     {
      "core": false,
      "name": "最大ドローダウンが平均年間利益の何年分か",
-     "value": 13.341213,
+     "value": 4.947642,
      "threshold": 2.0,
      "ok": false,
      "fmt": "x",
@@ -1227,7 +1227,7 @@
     {
      "core": true,
      "name": "ウォークフォワード通算のプロフィットファクター",
-     "value": 0.967253,
+     "value": 1.128725,
      "threshold": 1.15,
      "ok": false,
      "fmt": "x"
@@ -1235,20 +1235,20 @@
     {
      "core": true,
      "name": "近傍パラメータが学習期間で黒字だった割合",
-     "value": 0.666667,
+     "value": 0.571429,
      "threshold": 0.6,
-     "ok": true,
+     "ok": false,
      "fmt": "pct"
     }
    ],
    "walk_forward": {
     "months": 108,
-    "trades": 302,
-    "monthly_mean": -419.31806,
-    "profit_factor": 0.967253,
-    "positive_months": 0.388889,
-    "tstat": -0.086762,
-    "positive_years": 3,
+    "trades": 314,
+    "monthly_mean": 2178.079883,
+    "profit_factor": 1.128725,
+    "positive_months": 0.416667,
+    "tstat": 0.458154,
+    "positive_years": 4,
     "years": 9,
     "folds": [
      {
@@ -1261,9 +1261,9 @@
        "stop_pct": null,
        "market": "up200"
       },
-      "pnl": -154051.227933,
+      "pnl": -143142.123082,
       "trades": 52,
-      "pf": 0.541455
+      "pf": 0.56379
      },
      {
       "year": 2019,
@@ -1275,9 +1275,9 @@
        "stop_pct": null,
        "market": "up200"
       },
-      "pnl": 391.753905,
+      "pnl": 391.654363,
       "trades": 18,
-      "pf": 0.908838
+      "pf": 0.908837
      },
      {
       "year": 2020,
@@ -1285,13 +1285,13 @@
        "lookback": 250,
        "vol_ratio": 3.0,
        "exit_sma": 10,
-       "max_hold": 5,
+       "max_hold": 20,
        "stop_pct": null,
        "market": "up200"
       },
-      "pnl": -99157.918209,
-      "trades": 47,
-      "pf": 0.740544
+      "pnl": -130655.370219,
+      "trades": 41,
+      "pf": 0.856414
      },
      {
       "year": 2021,
@@ -1303,37 +1303,37 @@
        "stop_pct": null,
        "market": "up200"
       },
-      "pnl": 99484.6883,
+      "pnl": 99484.370489,
       "trades": 29,
-      "pf": 1.132394
+      "pf": 1.132393
      },
      {
       "year": 2022,
       "params": {
        "lookback": 250,
        "vol_ratio": 3.0,
-       "exit_sma": 20,
+       "exit_sma": 10,
        "max_hold": 20,
        "stop_pct": null,
        "market": "up200"
       },
-      "pnl": -223578.442721,
-      "trades": 19,
-      "pf": 0.220958
+      "pnl": -118157.200149,
+      "trades": 23,
+      "pf": 0.459364
      },
      {
       "year": 2023,
       "params": {
        "lookback": 250,
        "vol_ratio": 3.0,
-       "exit_sma": 20,
+       "exit_sma": 10,
        "max_hold": 20,
        "stop_pct": null,
        "market": "up200"
       },
-      "pnl": -49580.718861,
-      "trades": 36,
-      "pf": 0.921985
+      "pnl": 146105.74333,
+      "trades": 50,
+      "pf": 1.5744
      },
      {
       "year": 2024,
@@ -1345,7 +1345,7 @@
        "stop_pct": null,
        "market": "up200"
       },
-      "pnl": -103794.145031,
+      "pnl": -103794.144027,
       "trades": 41,
       "pf": 0.720949
      },
@@ -1359,7 +1359,7 @@
        "stop_pct": null,
        "market": "up200"
       },
-      "pnl": -33.165595,
+      "pnl": -33.164684,
       "trades": 30,
       "pf": 1.578143
      },
@@ -1373,89 +1373,89 @@
        "stop_pct": null,
        "market": "up200"
       },
-      "pnl": 485032.825615,
+      "pnl": 485032.86136,
       "trades": 30,
       "pf": 2.660902
      }
     ]
    },
    "is": {
-    "trades": 218,
-    "win_rate": 0.422018,
-    "profit_factor": 1.278274,
-    "avg_pnl": 2429.905589,
-    "avg_ret": 0.006689,
-    "avg_win": 26449.01307,
-    "avg_loss": -15107.855429,
-    "avg_days": 14.577982,
-    "total_pnl": 529719.418402,
+    "trades": 293,
+    "win_rate": 0.433447,
+    "profit_factor": 1.186534,
+    "avg_pnl": 1180.545441,
+    "avg_ret": 0.003914,
+    "avg_win": 17324.801323,
+    "avg_loss": -11170.782855,
+    "avg_days": 9.269625,
+    "total_pnl": 345899.814195,
     "months": 96,
-    "monthly_mean": 5714.551572,
+    "monthly_mean": 3735.068748,
     "monthly_median": 0.0,
-    "monthly_std": 46230.841139,
-    "monthly_worst": -97750.830652,
-    "monthly_best": 168401.759952,
-    "positive_months": 0.416667,
-    "active_months": 79,
-    "positive_active_months": 0.506329,
+    "monthly_std": 46698.014219,
+    "monthly_worst": -132058.517493,
+    "monthly_best": 183970.041052,
+    "positive_months": 0.385417,
+    "active_months": 77,
+    "positive_active_months": 0.480519,
     "target_months": 0.0,
-    "tstat": 1.211117,
-    "max_drawdown": 503761.74065,
-    "max_drawdown_pct": 0.167921,
-    "annual_return_pct": 0.022858,
-    "target_ratio": 0.028573
+    "tstat": 0.783675,
+    "max_drawdown": 310476.257032,
+    "max_drawdown_pct": 0.103492,
+    "annual_return_pct": 0.01494,
+    "target_ratio": 0.018675
    },
    "oos": {
-    "trades": 156,
-    "win_rate": 0.474359,
-    "profit_factor": 1.082724,
-    "avg_pnl": 813.614653,
-    "avg_ret": 0.004859,
-    "avg_win": 22449.13828,
-    "avg_loss": -18711.126181,
-    "avg_days": 14.717949,
-    "total_pnl": 126923.885895,
+    "trades": 214,
+    "win_rate": 0.443925,
+    "profit_factor": 1.334059,
+    "avg_pnl": 2495.866332,
+    "avg_ret": 0.009979,
+    "avg_win": 22452.421121,
+    "avg_loss": -13435.837071,
+    "avg_days": 9.369159,
+    "total_pnl": 534115.395067,
     "months": 60,
-    "monthly_mean": 1800.772557,
-    "monthly_median": -410.955533,
-    "monthly_std": 57874.464562,
-    "monthly_worst": -113483.015395,
-    "monthly_best": 263979.797748,
-    "positive_months": 0.366667,
-    "active_months": 53,
-    "positive_active_months": 0.415094,
-    "target_months": 0.016667,
-    "tstat": 0.241017,
-    "max_drawdown": 450687.898403,
-    "max_drawdown_pct": 0.150229,
-    "annual_return_pct": 0.007203,
-    "target_ratio": 0.009004
+    "monthly_mean": 8690.810158,
+    "monthly_median": 175.250885,
+    "monthly_std": 54758.634918,
+    "monthly_worst": -124701.291563,
+    "monthly_best": 181194.962393,
+    "positive_months": 0.516667,
+    "active_months": 54,
+    "positive_active_months": 0.574074,
+    "target_months": 0.0,
+    "tstat": 1.229372,
+    "max_drawdown": 211137.699895,
+    "max_drawdown_pct": 0.070379,
+    "annual_return_pct": 0.034763,
+    "target_ratio": 0.043454
    },
    "full": {
-    "trades": 374,
-    "win_rate": 0.44385,
-    "profit_factor": 1.191001,
-    "avg_pnl": 1755.73076,
-    "avg_ret": 0.005926,
-    "avg_win": 24665.936357,
-    "avg_loss": -16528.375629,
-    "avg_days": 14.636364,
-    "total_pnl": 656643.304297,
+    "trades": 507,
+    "win_rate": 0.43787,
+    "profit_factor": 1.254839,
+    "avg_pnl": 1735.730196,
+    "avg_ret": 0.006474,
+    "avg_win": 19519.053038,
+    "avg_loss": -12116.542334,
+    "avg_days": 9.311637,
+    "total_pnl": 880015.209262,
     "months": 156,
-    "monthly_mean": 4209.251951,
+    "monthly_mean": 5641.123136,
     "monthly_median": 0.0,
-    "monthly_std": 50877.839431,
-    "monthly_worst": -113483.015395,
-    "monthly_best": 263979.797748,
-    "positive_months": 0.397436,
-    "active_months": 132,
-    "positive_active_months": 0.469697,
-    "target_months": 0.00641,
-    "tstat": 1.033329,
-    "max_drawdown": 673878.312792,
-    "max_drawdown_pct": 0.224626,
-    "annual_return_pct": 0.016837,
-    "target_ratio": 0.021046
+    "monthly_std": 49837.524141,
+    "monthly_worst": -132058.517493,
+    "monthly_best": 183970.041052,
+    "positive_months": 0.435897,
+    "active_months": 131,
+    "positive_active_months": 0.519084,
+    "target_months": 0.0,
+    "tstat": 1.413746,
+    "max_drawdown": 334923.115914,
+    "max_drawdown_pct": 0.111641,
+    "annual_return_pct": 0.022564,
+    "target_ratio": 0.028206
    }
   },
   {
@@ -1499,7 +1499,7 @@
     {
      "core": true,
      "name": "月次損益の t値（全期間）",
-     "value": -0.169597,
+     "value": -0.172719,
      "threshold": 2.0,
      "ok": false,
      "fmt": "x"
@@ -1516,7 +1516,7 @@
     {
      "core": true,
      "name": "ウォークフォワード通算のプロフィットファクター",
-     "value": 0.781875,
+     "value": 0.772273,
      "threshold": 1.15,
      "ok": false,
      "fmt": "x"
@@ -1532,11 +1532,11 @@
    ],
    "walk_forward": {
     "months": 108,
-    "trades": 505,
-    "monthly_mean": -4115.047681,
-    "profit_factor": 0.781875,
-    "positive_months": 0.361111,
-    "tstat": -0.712955,
+    "trades": 441,
+    "monthly_mean": -4672.86921,
+    "profit_factor": 0.772273,
+    "positive_months": 0.351852,
+    "tstat": -0.905593,
     "positive_years": 3,
     "years": 9,
     "folds": [
@@ -1550,7 +1550,7 @@
        "stop_pct": 0.07,
        "market": "up200"
       },
-      "pnl": -64745.498825,
+      "pnl": -64745.458119,
       "trades": 48,
       "pf": 0.817815
      },
@@ -1564,7 +1564,7 @@
        "stop_pct": null,
        "market": "up200"
       },
-      "pnl": -27188.930843,
+      "pnl": -27189.02352,
       "trades": 29,
       "pf": 0.860422
      },
@@ -1578,9 +1578,9 @@
        "stop_pct": null,
        "market": "up200"
       },
-      "pnl": 15437.753833,
+      "pnl": 15437.649185,
       "trades": 54,
-      "pf": 1.0524
+      "pf": 1.052399
      },
      {
       "year": 2021,
@@ -1590,11 +1590,11 @@
        "trend": 200,
        "max_hold": 3,
        "stop_pct": null,
-       "market": "none"
+       "market": "up200"
       },
-      "pnl": -261748.656126,
-      "trades": 136,
-      "pf": 0.702675
+      "pnl": -217620.100808,
+      "trades": 117,
+      "pf": 0.725633
      },
      {
       "year": 2022,
@@ -1606,7 +1606,7 @@
        "stop_pct": null,
        "market": "up200"
       },
-      "pnl": -383506.43446,
+      "pnl": -383506.492623,
       "trades": 38,
       "pf": 0.153566
      },
@@ -1614,15 +1614,15 @@
       "year": 2023,
       "params": {
        "jump": 0.08,
-       "vol_ratio": 4.0,
+       "vol_ratio": 2.0,
        "trend": 200,
-       "max_hold": 3,
+       "max_hold": 20,
        "stop_pct": null,
        "market": "none"
       },
-      "pnl": 28715.209871,
-      "trades": 60,
-      "pf": 1.111476
+      "pnl": 261230.787304,
+      "trades": 30,
+      "pf": 2.121636
      },
      {
       "year": 2024,
@@ -1632,11 +1632,11 @@
        "trend": 200,
        "max_hold": 3,
        "stop_pct": null,
-       "market": "none"
+       "market": "up200"
       },
-      "pnl": -22889.707576,
-      "trades": 69,
-      "pf": 0.87478
+      "pnl": -62407.22966,
+      "trades": 64,
+      "pf": 0.790272
      },
      {
       "year": 2025,
@@ -1648,7 +1648,7 @@
        "stop_pct": null,
        "market": "none"
       },
-      "pnl": -158744.817327,
+      "pnl": -158744.639502,
       "trades": 38,
       "pf": 0.553488
      },
@@ -1658,93 +1658,93 @@
        "jump": 0.12,
        "vol_ratio": 4.0,
        "trend": 0,
-       "max_hold": 10,
+       "max_hold": 20,
        "stop_pct": null,
-       "market": "none"
+       "market": "up200"
       },
-      "pnl": 430245.931875,
-      "trades": 33,
-      "pf": 1.227658
+      "pnl": 132874.633042,
+      "trades": 23,
+      "pf": 0.581665
      }
     ]
    },
    "is": {
-    "trades": 442,
-    "win_rate": 0.506787,
-    "profit_factor": 1.016664,
-    "avg_pnl": 118.880006,
-    "avg_ret": 0.001102,
-    "avg_win": 14310.997979,
-    "avg_loss": -14463.846718,
-    "avg_days": 3.013575,
-    "total_pnl": 52544.962621,
+    "trades": 443,
+    "win_rate": 0.505643,
+    "profit_factor": 1.016067,
+    "avg_pnl": 114.423623,
+    "avg_ret": 0.001085,
+    "avg_win": 14310.995106,
+    "avg_loss": -14406.270496,
+    "avg_days": 3.013544,
+    "total_pnl": 50689.664995,
     "months": 96,
-    "monthly_mean": 547.343361,
+    "monthly_mean": 528.017344,
     "monthly_median": 0.0,
-    "monthly_std": 42353.789484,
-    "monthly_worst": -116996.923098,
-    "monthly_best": 132414.090086,
+    "monthly_std": 42333.931412,
+    "monthly_worst": -116996.812312,
+    "monthly_best": 132414.136532,
     "positive_months": 0.395833,
     "active_months": 77,
     "positive_active_months": 0.493506,
     "target_months": 0.0,
-    "tstat": 0.12662,
-    "max_drawdown": 484362.336795,
+    "tstat": 0.122207,
+    "max_drawdown": 484362.646626,
     "max_drawdown_pct": 0.161454,
-    "annual_return_pct": 0.002189,
-    "target_ratio": 0.002737
+    "annual_return_pct": 0.002112,
+    "target_ratio": 0.00264
    },
    "oos": {
     "trades": 381,
     "win_rate": 0.425197,
     "profit_factor": 0.938068,
-    "avg_pnl": -405.890773,
+    "avg_pnl": -405.891206,
     "avg_ret": -0.00122,
-    "avg_win": 14458.921021,
-    "avg_loss": -11401.778949,
+    "avg_win": 14458.918965,
+    "avg_loss": -11401.778182,
     "avg_days": 3.0,
-    "total_pnl": -154644.384328,
+    "total_pnl": -154644.549562,
     "months": 60,
-    "monthly_mean": -2577.406405,
-    "monthly_median": -1663.905169,
-    "monthly_std": 56646.220729,
-    "monthly_worst": -149431.46715,
-    "monthly_best": 204124.363637,
+    "monthly_mean": -2577.409159,
+    "monthly_median": -1663.849049,
+    "monthly_std": 56646.218371,
+    "monthly_worst": -149431.442081,
+    "monthly_best": 204124.334396,
     "positive_months": 0.35,
     "active_months": 52,
     "positive_active_months": 0.403846,
     "target_months": 0.016667,
     "tstat": -0.352442,
-    "max_drawdown": 457916.534027,
+    "max_drawdown": 457916.710785,
     "max_drawdown_pct": 0.152639,
     "annual_return_pct": -0.01031,
     "target_ratio": -0.012887
    },
    "full": {
-    "trades": 823,
-    "win_rate": 0.469016,
-    "profit_factor": 0.98193,
-    "avg_pnl": -124.057621,
-    "avg_ret": 2.7e-05,
-    "avg_win": 14373.07967,
-    "avg_loss": -12929.309323,
-    "avg_days": 3.00729,
-    "total_pnl": -102099.421708,
+    "trades": 824,
+    "win_rate": 0.468447,
+    "profit_factor": 0.981607,
+    "avg_pnl": -126.15884,
+    "avg_ret": 1.9e-05,
+    "avg_win": 14373.07714,
+    "avg_loss": -12904.024339,
+    "avg_days": 3.007282,
+    "total_pnl": -103954.884567,
     "months": 156,
-    "monthly_mean": -654.483472,
+    "monthly_mean": -666.377465,
     "monthly_median": 0.0,
-    "monthly_std": 48199.485687,
-    "monthly_worst": -149431.46715,
-    "monthly_best": 204124.363637,
+    "monthly_std": 48188.493442,
+    "monthly_worst": -149431.442081,
+    "monthly_best": 204124.334396,
     "positive_months": 0.378205,
     "active_months": 129,
     "positive_active_months": 0.457364,
     "target_months": 0.00641,
-    "tstat": -0.169597,
-    "max_drawdown": 780332.96761,
+    "tstat": -0.172719,
+    "max_drawdown": 780333.615867,
     "max_drawdown_pct": 0.260111,
-    "annual_return_pct": -0.002618,
-    "target_ratio": -0.003272
+    "annual_return_pct": -0.002666,
+    "target_ratio": -0.003332
    }
   },
   {
@@ -1754,7 +1754,7 @@
    "candidate_params": {
     "lookback": 60,
     "vol_ratio": 2.0,
-    "exit_sma": 10,
+    "exit_sma": 5,
     "max_hold": 10,
     "stop_pct": 0.07,
     "market": "none"
@@ -1764,7 +1764,7 @@
     {
      "core": true,
      "name": "未使用データでの取引回数",
-     "value": 270,
+     "value": 352,
      "threshold": 80,
      "ok": true,
      "fmt": "int"
@@ -1772,7 +1772,7 @@
     {
      "core": true,
      "name": "未使用データのプロフィットファクター",
-     "value": 0.650722,
+     "value": 0.61107,
      "threshold": 1.25,
      "ok": false,
      "fmt": "x"
@@ -1780,7 +1780,7 @@
     {
      "core": false,
      "name": "未使用データでプラスだった月の割合（取引があった月のうち）",
-     "value": 0.366667,
+     "value": 0.283333,
      "threshold": 0.55,
      "ok": false,
      "fmt": "pct"
@@ -1788,7 +1788,7 @@
     {
      "core": true,
      "name": "月次損益の t値（全期間）",
-     "value": -2.461609,
+     "value": -2.650008,
      "threshold": 2.0,
      "ok": false,
      "fmt": "x"
@@ -1805,7 +1805,7 @@
     {
      "core": true,
      "name": "ウォークフォワード通算のプロフィットファクター",
-     "value": 0.773793,
+     "value": 0.763086,
      "threshold": 1.15,
      "ok": false,
      "fmt": "x"
@@ -1821,11 +1821,11 @@
    ],
    "walk_forward": {
     "months": 108,
-    "trades": 523,
-    "monthly_mean": -4979.09812,
-    "profit_factor": 0.773793,
-    "positive_months": 0.333333,
-    "tstat": -1.796342,
+    "trades": 600,
+    "monthly_mean": -5532.465128,
+    "profit_factor": 0.763086,
+    "positive_months": 0.296296,
+    "tstat": -2.036698,
     "positive_years": 1,
     "years": 9,
     "folds": [
@@ -1839,9 +1839,9 @@
        "stop_pct": 0.07,
        "market": "none"
       },
-      "pnl": 99068.265144,
-      "trades": 111,
-      "pf": 1.271782
+      "pnl": 108610.153807,
+      "trades": 113,
+      "pf": 1.289668
      },
      {
       "year": 2019,
@@ -1853,9 +1853,9 @@
        "stop_pct": 0.07,
        "market": "none"
       },
-      "pnl": -374.362593,
+      "pnl": -5011.330037,
       "trades": 63,
-      "pf": 0.998471
+      "pf": 0.979908
      },
      {
       "year": 2020,
@@ -1863,13 +1863,13 @@
        "lookback": 60,
        "vol_ratio": 2.0,
        "exit_sma": 5,
-       "max_hold": 10,
+       "max_hold": 5,
        "stop_pct": 0.07,
        "market": "none"
       },
-      "pnl": -54882.075554,
-      "trades": 63,
-      "pf": 0.831592
+      "pnl": -12230.037816,
+      "trades": 69,
+      "pf": 0.962917
      },
      {
       "year": 2021,
@@ -1881,7 +1881,7 @@
        "stop_pct": 0.07,
        "market": "none"
       },
-      "pnl": -142055.311127,
+      "pnl": -142055.652864,
       "trades": 62,
       "pf": 0.526197
      },
@@ -1890,150 +1890,150 @@
       "params": {
        "lookback": 60,
        "vol_ratio": 2.0,
-       "exit_sma": 10,
+       "exit_sma": 5,
        "max_hold": 10,
        "stop_pct": 0.07,
        "market": "none"
       },
-      "pnl": -84453.648945,
-      "trades": 58,
-      "pf": 0.741307
+      "pnl": -102326.019033,
+      "trades": 80,
+      "pf": 0.734894
      },
      {
       "year": 2023,
       "params": {
        "lookback": 60,
        "vol_ratio": 2.0,
-       "exit_sma": 10,
+       "exit_sma": 5,
        "max_hold": 10,
        "stop_pct": 0.07,
        "market": "none"
       },
-      "pnl": -16930.054306,
-      "trades": 51,
-      "pf": 0.899484
+      "pnl": -76876.704064,
+      "trades": 68,
+      "pf": 0.721541
      },
      {
       "year": 2024,
       "params": {
        "lookback": 60,
        "vol_ratio": 2.0,
-       "exit_sma": 10,
+       "exit_sma": 5,
        "max_hold": 10,
        "stop_pct": 0.07,
        "market": "none"
       },
-      "pnl": -126397.490446,
-      "trades": 58,
-      "pf": 0.616864
+      "pnl": -170189.993661,
+      "trades": 70,
+      "pf": 0.465147
      },
      {
       "year": 2025,
       "params": {
        "lookback": 60,
        "vol_ratio": 2.0,
-       "exit_sma": 10,
+       "exit_sma": 5,
        "max_hold": 10,
        "stop_pct": 0.07,
        "market": "none"
       },
-      "pnl": -191523.503337,
-      "trades": 51,
-      "pf": 0.275829
+      "pnl": -182495.369161,
+      "trades": 64,
+      "pf": 0.279836
      },
      {
       "year": 2026,
       "params": {
        "lookback": 60,
        "vol_ratio": 2.0,
-       "exit_sma": 10,
+       "exit_sma": 5,
        "max_hold": 10,
        "stop_pct": 0.07,
        "market": "down200"
       },
-      "pnl": -20194.415819,
-      "trades": 6,
-      "pf": 0.379154
+      "pnl": -14931.281016,
+      "trades": 11,
+      "pf": 0.710471
      }
     ]
    },
    "is": {
-    "trades": 466,
-    "win_rate": 0.381974,
-    "profit_factor": 0.808122,
-    "avg_pnl": -1125.410614,
-    "avg_ret": -0.004433,
-    "avg_win": 12408.781119,
-    "avg_loss": -9490.293004,
-    "avg_days": 7.098712,
-    "total_pnl": -524441.345935,
+    "trades": 583,
+    "win_rate": 0.363636,
+    "profit_factor": 0.841871,
+    "avg_pnl": -725.543768,
+    "avg_ret": -0.002731,
+    "avg_win": 10622.627512,
+    "avg_loss": -7210.213071,
+    "avg_days": 4.617496,
+    "total_pnl": -422992.01697,
     "months": 96,
-    "monthly_mean": -5375.292118,
-    "monthly_median": -7358.186231,
-    "monthly_std": 34889.720846,
-    "monthly_worst": -107613.467119,
-    "monthly_best": 72957.965812,
-    "positive_months": 0.375,
+    "monthly_mean": -4406.166843,
+    "monthly_median": -5158.644647,
+    "monthly_std": 32386.450307,
+    "monthly_worst": -76225.339531,
+    "monthly_best": 61453.012719,
+    "positive_months": 0.427083,
     "active_months": 93,
-    "positive_active_months": 0.387097,
+    "positive_active_months": 0.44086,
     "target_months": 0.0,
-    "tstat": -1.509525,
-    "max_drawdown": 652596.648543,
-    "max_drawdown_pct": 0.217532,
-    "annual_return_pct": -0.021501,
-    "target_ratio": -0.026876
+    "tstat": -1.333009,
+    "max_drawdown": 563121.017077,
+    "max_drawdown_pct": 0.187707,
+    "annual_return_pct": -0.017625,
+    "target_ratio": -0.022031
    },
    "oos": {
-    "trades": 270,
-    "win_rate": 0.366667,
-    "profit_factor": 0.650722,
-    "avg_pnl": -1731.527871,
-    "avg_ret": -0.009521,
-    "avg_win": 8797.97145,
-    "avg_loss": -7827.553794,
-    "avg_days": 6.77037,
-    "total_pnl": -467512.525301,
+    "trades": 352,
+    "win_rate": 0.34375,
+    "profit_factor": 0.61107,
+    "avg_pnl": -1605.791984,
+    "avg_ret": -0.008471,
+    "avg_win": 7339.494496,
+    "avg_loss": -6291.418235,
+    "avg_days": 4.255682,
+    "total_pnl": -565238.778216,
     "months": 60,
-    "monthly_mean": -7887.358384,
-    "monthly_median": -8334.095227,
-    "monthly_std": 27492.94913,
-    "monthly_worst": -88329.357053,
-    "monthly_best": 56751.714707,
-    "positive_months": 0.366667,
+    "monthly_mean": -9420.646304,
+    "monthly_median": -8902.689829,
+    "monthly_std": 25245.489383,
+    "monthly_worst": -80897.333887,
+    "monthly_best": 69750.824398,
+    "positive_months": 0.283333,
     "active_months": 60,
-    "positive_active_months": 0.366667,
+    "positive_active_months": 0.283333,
     "target_months": 0.0,
-    "tstat": -2.222214,
-    "max_drawdown": 546961.901974,
-    "max_drawdown_pct": 0.182321,
-    "annual_return_pct": -0.031549,
-    "target_ratio": -0.039437
+    "tstat": -2.890497,
+    "max_drawdown": 692625.776536,
+    "max_drawdown_pct": 0.230875,
+    "annual_return_pct": -0.037683,
+    "target_ratio": -0.047103
    },
    "full": {
-    "trades": 736,
-    "win_rate": 0.376359,
-    "profit_factor": 0.756379,
-    "avg_pnl": -1347.763412,
-    "avg_ret": -0.0063,
-    "avg_win": 11118.275136,
-    "avg_loss": -8870.841141,
-    "avg_days": 6.978261,
-    "total_pnl": -991953.871236,
+    "trades": 935,
+    "win_rate": 0.35615,
+    "profit_factor": 0.760621,
+    "avg_pnl": -1056.931332,
+    "avg_ret": -0.004892,
+    "avg_win": 9429.657257,
+    "avg_loss": -6857.652262,
+    "avg_days": 4.481283,
+    "total_pnl": -988230.795186,
     "months": 156,
-    "monthly_mean": -6341.471451,
-    "monthly_median": -7979.927286,
-    "monthly_std": 32176.095521,
-    "monthly_worst": -107613.467119,
-    "monthly_best": 72957.965812,
+    "monthly_mean": -6334.81279,
+    "monthly_median": -6681.538492,
+    "monthly_std": 29857.185418,
+    "monthly_worst": -80897.333887,
+    "monthly_best": 69750.824398,
     "positive_months": 0.371795,
     "active_months": 153,
     "positive_active_months": 0.379085,
     "target_months": 0.0,
-    "tstat": -2.461609,
-    "max_drawdown": 1119007.000147,
-    "max_drawdown_pct": 0.373002,
-    "annual_return_pct": -0.025366,
-    "target_ratio": -0.031707
+    "tstat": -2.650008,
+    "max_drawdown": 1099062.026233,
+    "max_drawdown_pct": 0.366354,
+    "annual_return_pct": -0.025339,
+    "target_ratio": -0.031674
    }
   }
  ]
